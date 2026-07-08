@@ -1,0 +1,16 @@
+Validation: Check data shape/format.
+Example: Ensure email looks like name@site.com or password is at least 8 characters.
+
+
+Verification: Prove a piece of data is real/owned.
+Example: Send OTP or verification link to confirm the email/phone.
+
+
+Authentication: Prove who the user is.
+Example: Login with username/password or sign in with Google (now we know “who” you are).
+
+
+Authorization: Decide what that authenticated user can do.
+Example: Only admins can delete posts; regular users can only create or edit their own posts.
+
+
