@@ -14,3 +14,4 @@ Authorization: Decide what that authenticated user can do.
 Example: Only admins can delete posts; regular users can only create or edit their own posts.
 
 
+Cookies Storage:
